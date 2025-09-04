@@ -1,0 +1,21 @@
+fileFormatVersion: 2
+guid: 96121b0b40bfc694bb3ab25efd713858
+timeCreated: 1532976718
+licenseType: Pro
+TrueTypeFontImporter:
+  serializedVersion: 4
+  fontSize: 16
+  forceTextureCase: -2
+  characterSpacing: 0
+  characterPadding: 1
+  includeFontData: 1
+  fontName: BadaBoom CE
+  fontNames:
+  - BadaBoom CE
+  fallbackFontReferences: []
+  customCharacters: 
+  fontRenderingMode: 0
+  ascentCalculationMode: 1
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

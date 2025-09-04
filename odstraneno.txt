@@ -1,0 +1,5 @@
+2 advertisiment legacy
+3 in app purchasing
+4 analytic library
+5 test framework
+6 custom NUnit

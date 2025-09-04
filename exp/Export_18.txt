@@ -1,0 +1,125 @@
+using UnityEngine;
+public class Export_18 : MonoBehaviour
+{
+public void setUp()
+{
+int i = 0;
+//------- 24 / 24 / 24 / 24
+Data.In.bublina_StartTime = new float[24];
+Data.In.bublina_EndTime = new float[24];
+Data.In.bublina_who = new int[24];
+Data.In.bublina_text = new string[24];
+//---------------------
+int i = 0;
+//------- 24 / 24 / 24 / 24
+Data.In.bublina_StartTimeB = new float[24];
+Data.In.bublina_EndTimeB = new float[24];
+Data.In.bublina_whoB = new int[24];
+Data.In.bublina_textB = new string[24];
+//---------------------
+i = -1;
+/*0*/i++;Data.In.bublina_who[i] = 2;/***/Data.In.bublina_whoB[i] = 2;
+/*1*/i++;Data.In.bublina_who[i] = 1;/***/Data.In.bublina_whoB[i] = 1;
+/*2*/i++;Data.In.bublina_who[i] = 1;/***/Data.In.bublina_whoB[i] = 1;
+/*3*/i++;Data.In.bublina_who[i] = 2;/***/Data.In.bublina_whoB[i] = 2;
+/*4*/i++;Data.In.bublina_who[i] = 1;/***/Data.In.bublina_whoB[i] = 1;
+/*5*/i++;Data.In.bublina_who[i] = 2;/***/Data.In.bublina_whoB[i] = 2;
+/*6*/i++;Data.In.bublina_who[i] = 1;/***/Data.In.bublina_whoB[i] = 1;
+/*7*/i++;Data.In.bublina_who[i] = 2;/***/Data.In.bublina_whoB[i] = 2;
+/*8*/i++;Data.In.bublina_who[i] = 1;/***/Data.In.bublina_whoB[i] = 1;
+/*9*/i++;Data.In.bublina_who[i] = 1;/***/Data.In.bublina_whoB[i] = 1;
+/*10*/i++;Data.In.bublina_who[i] = 2;/***/Data.In.bublina_whoB[i] = 2;
+/*11*/i++;Data.In.bublina_who[i] = 1;/***/Data.In.bublina_whoB[i] = 1;
+/*12*/i++;Data.In.bublina_who[i] = 2;/***/Data.In.bublina_whoB[i] = 2;
+/*13*/i++;Data.In.bublina_who[i] = 2;/***/Data.In.bublina_whoB[i] = 2;
+/*14*/i++;Data.In.bublina_who[i] = 1;/***/Data.In.bublina_whoB[i] = 1;
+/*15*/i++;Data.In.bublina_who[i] = 1;/***/Data.In.bublina_whoB[i] = 1;
+/*16*/i++;Data.In.bublina_who[i] = 1;/***/Data.In.bublina_whoB[i] = 1;
+/*17*/i++;Data.In.bublina_who[i] = 2;/***/Data.In.bublina_whoB[i] = 2;
+/*18*/i++;Data.In.bublina_who[i] = 1;/***/Data.In.bublina_whoB[i] = 1;
+/*19*/i++;Data.In.bublina_who[i] = 1;/***/Data.In.bublina_whoB[i] = 1;
+/*20*/i++;Data.In.bublina_who[i] = 1;/***/Data.In.bublina_whoB[i] = 1;
+/*21*/i++;Data.In.bublina_who[i] = 2;/***/Data.In.bublina_whoB[i] = 2;
+/*22*/i++;Data.In.bublina_who[i] = 1;/***/Data.In.bublina_whoB[i] = 1;
+/*23*/i++;Data.In.bublina_who[i] = 2;/***/Data.In.bublina_whoB[i] = 2;
+//---------------------
+i = -1;
+/*0*/i++;Data.In.bublina_StartTime[i] = 0.1668335;/***/Data.In.bublina_StartTimeB[i] = 0.1668335;
+/*1*/i++;Data.In.bublina_StartTime[i] = 2.902903;/***/Data.In.bublina_StartTimeB[i] = 2.902903;
+/*2*/i++;Data.In.bublina_StartTime[i] = 4.371037;/***/Data.In.bublina_StartTimeB[i] = 4.371037;
+/*3*/i++;Data.In.bublina_StartTime[i] = 7.273941;/***/Data.In.bublina_StartTimeB[i] = 7.273941;
+/*4*/i++;Data.In.bublina_StartTime[i] = 9.943276;/***/Data.In.bublina_StartTimeB[i] = 9.943276;
+/*5*/i++;Data.In.bublina_StartTime[i] = 12.21221;/***/Data.In.bublina_StartTimeB[i] = 12.21221;
+/*6*/i++;Data.In.bublina_StartTime[i] = 15.81582;/***/Data.In.bublina_StartTimeB[i] = 15.81582;
+/*7*/i++;Data.In.bublina_StartTime[i] = 17.88455;/***/Data.In.bublina_StartTimeB[i] = 17.88455;
+/*8*/i++;Data.In.bublina_StartTime[i] = 20.38705;/***/Data.In.bublina_StartTimeB[i] = 20.38705;
+/*9*/i++;Data.In.bublina_StartTime[i] = 22.58926;/***/Data.In.bublina_StartTimeB[i] = 22.58926;
+/*10*/i++;Data.In.bublina_StartTime[i] = 24.72472;/***/Data.In.bublina_StartTimeB[i] = 24.72472;
+/*11*/i++;Data.In.bublina_StartTime[i] = 27.62763;/***/Data.In.bublina_StartTimeB[i] = 27.62763;
+/*12*/i++;Data.In.bublina_StartTime[i] = 30.03003;/***/Data.In.bublina_StartTimeB[i] = 30.03003;
+/*13*/i++;Data.In.bublina_StartTime[i] = 32.63263;/***/Data.In.bublina_StartTimeB[i] = 32.63263;
+/*14*/i++;Data.In.bublina_StartTime[i] = 34.20087;/***/Data.In.bublina_StartTimeB[i] = 34.20087;
+/*15*/i++;Data.In.bublina_StartTime[i] = 36.43644;/***/Data.In.bublina_StartTimeB[i] = 36.60327;
+/*16*/i++;Data.In.bublina_StartTime[i] = 38.10477;/***/Data.In.bublina_StartTimeB[i] = 38.10477;
+/*17*/i++;Data.In.bublina_StartTime[i] = 42.24224;/***/Data.In.bublina_StartTimeB[i] = 42.24224;
+/*18*/i++;Data.In.bublina_StartTime[i] = 45.01168;/***/Data.In.bublina_StartTimeB[i] = 45.01168;
+/*19*/i++;Data.In.bublina_StartTime[i] = 48.61528;/***/Data.In.bublina_StartTimeB[i] = 48.61528;
+/*20*/i++;Data.In.bublina_StartTime[i] = 50.61728;/***/Data.In.bublina_StartTimeB[i] = 50.61728;
+/*21*/i++;Data.In.bublina_StartTime[i] = 53.25325;/***/Data.In.bublina_StartTimeB[i] = 53.25325;
+/*22*/i++;Data.In.bublina_StartTime[i] = 55.32199;/***/Data.In.bublina_StartTimeB[i] = 55.32199;
+/*23*/i++;Data.In.bublina_StartTime[i] = 56.99032;/***/Data.In.bublina_StartTimeB[i] = 56.99032;
+//---------------------
+i = -1;
+/*0*/i++;Data.In.bublina_text[i] = "Ahoj Chrisi, <br>jak se máš?";/***/Data.In.bublina_textB[i] = "Hi Chris, <br>how are you?";
+/*1*/i++;Data.In.bublina_text[i] = "Mám se skvěle, <br>děkuji. ";/***/Data.In.bublina_textB[i] = "I'm great <br>thanks. ";
+/*2*/i++;Data.In.bublina_text[i] = "Jsem na letišti, <br>protože jedu <br>na prázdniny.";/***/Data.In.bublina_textB[i] = "I'm at the <br>airport because I am <br>going on holiday.";
+/*3*/i++;Data.In.bublina_text[i] = "Báječné! <br>Kam jedeš?";/***/Data.In.bublina_textB[i] = "Lovely! Where <br>are you going?";
+/*4*/i++;Data.In.bublina_text[i] = "Jedu do Španělska <br>na dva týdny.";/***/Data.In.bublina_textB[i] = "I'm going to Spain <br>for 2 weeks.";
+/*5*/i++;Data.In.bublina_text[i] = "Doufám, že si to užiješ. <br>Máš rád létání?";/***/Data.In.bublina_textB[i] = "I hope you enjoy it. <br>Do you like flying?";
+/*6*/i++;Data.In.bublina_text[i] = "Ano, mám <br>rád letadla.";/***/Data.In.bublina_textB[i] = "Yes, I like <br>aeroplanes.";
+/*7*/i++;Data.In.bublina_text[i] = "Takže jsi u odbavovací <br>přepážky?";/***/Data.In.bublina_textB[i] = "So are you at <br>the check-in <br>desk?";
+/*8*/i++;Data.In.bublina_text[i] = "Ne, odbavil <br>jsem se <br>přes internet ";/***/Data.In.bublina_textB[i] = "No, I checked <br>in online";
+/*9*/i++;Data.In.bublina_text[i] = "a mám pouze <br>příruční zavazadlo.";/***/Data.In.bublina_textB[i] = "and I just have <br>a carry-on bag.";
+/*10*/i++;Data.In.bublina_text[i] = "Takže nemáš <br>žádný velký <br>kufr?";/***/Data.In.bublina_textB[i] = "So you don't <br>have any <br>big luggage?";
+/*11*/i++;Data.In.bublina_text[i] = "Ne, jen <br>tu tašku.";/***/Data.In.bublina_textB[i] = "No, just <br>the bag.";
+/*12*/i++;Data.In.bublina_text[i] = "Takže jsi teď u pasové <br>kontroly ";/***/Data.In.bublina_textB[i] = "So are you at  <br>passport <br>control";
+/*13*/i++;Data.In.bublina_text[i] = "a bezpečnostního <br>rámu?";/***/Data.In.bublina_textB[i] = "and security?";
+/*14*/i++;Data.In.bublina_text[i] = "Ne, jsem <br>v odletové hale,  ";/***/Data.In.bublina_textB[i] = "No, I am <br>in the departure <br>lounge ";
+/*15*/i++;Data.In.bublina_text[i] = "zatímco <br>čekám <br>na můj let,";/***/Data.In.bublina_textB[i] = "while <br>I wait for <br>my flight";
+/*16*/i++;Data.In.bublina_text[i] = "ale má zpoždění, <br>takže odlet bude <br>za hodinu.";/***/Data.In.bublina_textB[i] = "but it is delayed <br>so the take-off <br>is in one hour.";
+/*17*/i++;Data.In.bublina_text[i] = "A kdy přistaneš?";/***/Data.In.bublina_textB[i] = "And when <br>will you land?";
+/*18*/i++;Data.In.bublina_text[i] = "Asi za tři hodiny, <br>což je v pohodě,";/***/Data.In.bublina_textB[i] = "In about 3 hours, <br>so it is okay ";
+/*19*/i++;Data.In.bublina_text[i] = "ale možná budu <br>muset jít přes <br>celnici ";/***/Data.In.bublina_textB[i] = "but I might <br>go through <br>customs";
+/*20*/i++;Data.In.bublina_text[i] = "a musím si <br>objednat taxík <br>na hotel.";/***/Data.In.bublina_textB[i] = "and I need <br>to order a taxi <br>to my hotel.";
+/*21*/i++;Data.In.bublina_text[i] = "Okay, měj <br>klidný výlet!";/***/Data.In.bublina_textB[i] = "Okay, have <br>a safe trip!";
+/*22*/i++;Data.In.bublina_text[i] = "Děkuji, ahoj!";/***/Data.In.bublina_textB[i] = "Thanks, bye!";
+/*23*/i++;Data.In.bublina_text[i] = "Ahoj!";/***/Data.In.bublina_textB[i] = "Bye!";
+//---------------------
+i = -1;
+/*0*/i++;Data.In.bublina_EndTime[i] = 2.802803;/***/Data.In.bublina_EndTimeB[i] = 2.802803;
+/*1*/i++;Data.In.bublina_EndTime[i] = 4.371037;/***/Data.In.bublina_EndTimeB[i] = 4.371037;
+/*2*/i++;Data.In.bublina_EndTime[i] = 7.273941;/***/Data.In.bublina_EndTimeB[i] = 7.273941;
+/*3*/i++;Data.In.bublina_EndTime[i] = 10.04338;/***/Data.In.bublina_EndTimeB[i] = 10.04338;
+/*4*/i++;Data.In.bublina_EndTime[i] = 12.24558;/***/Data.In.bublina_EndTimeB[i] = 12.24558;
+/*5*/i++;Data.In.bublina_EndTime[i] = 15.78245;/***/Data.In.bublina_EndTimeB[i] = 15.78245;
+/*6*/i++;Data.In.bublina_EndTime[i] = 17.85118;/***/Data.In.bublina_EndTimeB[i] = 17.85118;
+/*7*/i++;Data.In.bublina_EndTime[i] = 20.52052;/***/Data.In.bublina_EndTimeB[i] = 20.52052;
+/*8*/i++;Data.In.bublina_EndTime[i] = 22.55589;/***/Data.In.bublina_EndTimeB[i] = 22.55589;
+/*9*/i++;Data.In.bublina_EndTime[i] = 24.65799;/***/Data.In.bublina_EndTimeB[i] = 24.65799;
+/*10*/i++;Data.In.bublina_EndTime[i] = 27.59426;/***/Data.In.bublina_EndTimeB[i] = 27.59426;
+/*11*/i++;Data.In.bublina_EndTime[i] = 30.03003;/***/Data.In.bublina_EndTimeB[i] = 30.03003;
+/*12*/i++;Data.In.bublina_EndTime[i] = 32.3657;/***/Data.In.bublina_EndTimeB[i] = 32.3657;
+/*13*/i++;Data.In.bublina_EndTime[i] = 34.03403;/***/Data.In.bublina_EndTimeB[i] = 34.03403;
+/*14*/i++;Data.In.bublina_EndTime[i] = 36.43644;/***/Data.In.bublina_EndTimeB[i] = 36.5699;
+/*15*/i++;Data.In.bublina_EndTime[i] = 37.97131;/***/Data.In.bublina_EndTimeB[i] = 38.03804;
+/*16*/i++;Data.In.bublina_EndTime[i] = 42.07541;/***/Data.In.bublina_EndTimeB[i] = 42.07541;
+/*17*/i++;Data.In.bublina_EndTime[i] = 44.81148;/***/Data.In.bublina_EndTimeB[i] = 44.81148;
+/*18*/i++;Data.In.bublina_EndTime[i] = 48.54855;/***/Data.In.bublina_EndTimeB[i] = 48.54855;
+/*19*/i++;Data.In.bublina_EndTime[i] = 50.55055;/***/Data.In.bublina_EndTimeB[i] = 50.55055;
+/*20*/i++;Data.In.bublina_EndTime[i] = 53.38672;/***/Data.In.bublina_EndTimeB[i] = 53.38672;
+/*21*/i++;Data.In.bublina_EndTime[i] = 55.48882;/***/Data.In.bublina_EndTimeB[i] = 55.48882;
+/*22*/i++;Data.In.bublina_EndTime[i] = 57.12379;/***/Data.In.bublina_EndTimeB[i] = 57.12379;
+/*23*/i++;Data.In.bublina_EndTime[i] = 57.75776;/***/Data.In.bublina_EndTimeB[i] = 57.95796;
+//---------------------
+}
+}
